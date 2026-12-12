@@ -318,7 +318,8 @@ https://github.com/thipparthi27/NightShift
 ## 15. Project Demonstration
 
 **Demo Video:**  
-[Add your public Google Drive or YouTube demonstration link here]
+**Watch the NightShift prototype demonstration:**
+https://drive.google.com/file/d/1qOnuhUceNM_R6oBxrzeyCUdHEPjbCTsC/view?usp=drivesdk
 
 The demonstration video will showcase the agent investigation process, tool execution, scratch validation, patch operation, persistent memory, and final report.
 
