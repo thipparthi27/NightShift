@@ -1,0 +1,22 @@
+{"time":"2026-12-12T10:41:52.295Z","tool":"list_failed_builds","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:24.142Z","tool":"recall_known_issues","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:24.168Z","tool":"list_failed_builds","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:28.174Z","tool":"search_log","args":{"build_id":"build-101","pattern":"fail"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:28.187Z","tool":"search_log","args":{"build_id":"build-102","pattern":"fail"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:28.200Z","tool":"search_log","args":{"build_id":"build-103","pattern":"fail"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:28.212Z","tool":"search_log","args":{"build_id":"build-104","pattern":"fail"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:30.508Z","tool":"read_log_chunk","args":{"build_id":"build-101","start_line":3500,"num_lines":50},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:30.528Z","tool":"read_log_chunk","args":{"build_id":"build-102","start_line":3220,"num_lines":50},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:30.546Z","tool":"search_log","args":{"build_id":"build-103","pattern":"ETARGET"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:37.221Z","tool":"read_source_file","args":{"file":"test/pricing.test.js"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:39.583Z","tool":"read_source_file","args":{"file":"src/pricing.js"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:41.696Z","tool":"make_scratch_copy","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:43.195Z","tool":"run_tests_in_scratch","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:44.518Z","tool":"apply_patch_to_scratch","args":{"file":"src/pricing.js","old_text":"  return subtotal + tax + tax;","new_text":"  return subtotal + tax;"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:43:45.965Z","tool":"run_tests_in_scratch","args":{},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:00.322Z","tool":"apply_patch","args":{"file":"src/pricing.js","old_text":"  return subtotal + tax + tax;","new_text":"  return subtotal + tax;","summary":"Fixed calculateTotal to add tax once instead of twice.","tests_before":"pass 3, fail 2","tests_after":"pass 5, fail 0"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:02.766Z","tool":"save_known_issue","args":{"kind":"real_bug_fixed","signature":"total includes 10 percent tax once","note":"AssertionError: Expected 1200 !== 1100 due to double tax addition in calculateTotal"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:02.782Z","tool":"save_known_issue","args":{"kind":"flaky_test","signature":"cart reminder email is sent within 2000ms","note":"Reminder fired after 2043ms, exceeding limit of 2000ms intermittently"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:02.795Z","tool":"save_known_issue","args":{"kind":"dependency","signature":"shopkit-core@1.3.7 not found / ETARGET","note":"npm install failed with ETARGET during package resolution"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:02.808Z","tool":"save_known_issue","args":{"kind":"infrastructure","signature":"ci-runner-07 out of memory","note":"Process killed with exit code 137 due to JavaScript heap out of memory"},"ok":true,"message":"ok"}
+{"time":"2026-12-12T10:49:06.053Z","tool":"write_report","args":{"markdown":"**NightShift Report — 2026-12-08**\n4 builds failed: 1 fixed, 3 left alone, 0 could not be verified.\n\n### Needs Your Acti ...[cut]"},"ok":true,"message":"ok"}
