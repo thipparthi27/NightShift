@@ -1,0 +1,16 @@
+{
+  "build_id": "build-101",
+  "project": "shop-app",
+  "branch": "main",
+  "trigger": "nightly",
+  "started_at": "2026-12-08T02:00:00Z",
+  "status": "failed",
+  "log_file": "build.log",
+  "log_lines": 4658,
+  "exit_code": 1,
+  "runner": "ci-runner-03",
+  "commit": "a1f4c92",
+  "recent_results_same_commit": [
+    "fail"
+  ]
+}

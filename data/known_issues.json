@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "real_bug_fixed",
+    "signature": "total includes 10 percent tax once",
+    "note": "AssertionError: Expected 1200 !== 1100 due to double tax addition in calculateTotal",
+    "first_seen": "2026-12-12T10:49:02.763Z",
+    "last_seen": "2026-12-12T10:49:02.763Z",
+    "seen_count": 1
+  },
+  {
+    "kind": "flaky_test",
+    "signature": "cart reminder email is sent within 2000ms",
+    "note": "Reminder fired after 2043ms, exceeding limit of 2000ms intermittently",
+    "first_seen": "2026-12-12T10:49:02.780Z",
+    "last_seen": "2026-12-12T10:49:02.780Z",
+    "seen_count": 1
+  },
+  {
+    "kind": "dependency",
+    "signature": "shopkit-core@1.3.7 not found / ETARGET",
+    "note": "npm install failed with ETARGET during package resolution",
+    "first_seen": "2026-12-12T10:49:02.790Z",
+    "last_seen": "2026-12-12T10:49:02.790Z",
+    "seen_count": 1
+  },
+  {
+    "kind": "infrastructure",
+    "signature": "ci-runner-07 out of memory",
+    "note": "Process killed with exit code 137 due to JavaScript heap out of memory",
+    "first_seen": "2026-12-12T10:49:02.805Z",
+    "last_seen": "2026-12-12T10:49:02.805Z",
+    "seen_count": 1
+  }
+]
